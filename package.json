@@ -10,7 +10,8 @@
     "build": "npm run build:app && npm run build:electron",
     "preview": "node scripts/preview-server.mjs",
     "package:win": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-installer.ps1",
-    "package:win:dir": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-installer.ps1 -DirOnly"
+    "package:win:dir": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-installer.ps1 -DirOnly",
+    "package:mac": "bash scripts/build-macos.sh"
   },
   "devDependencies": {
     "@babel/core": "^7.26.0",
